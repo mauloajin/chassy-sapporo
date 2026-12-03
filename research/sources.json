@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名/NAPを別途確認",
+    "csvName": "Chassy 札幌｜隠れ家ビストロ&バル 札幌駅前",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "17:00-23:00",
+      "火曜日の営業時間": "11:30-14:00, 17:00-23:00",
+      "水曜日の営業時間": "11:30-14:00, 17:00-23:00",
+      "木曜日の営業時間": "11:30-14:00, 17:00-23:00",
+      "金曜日の営業時間": "11:30-14:00, 17:00-23:00",
+      "土曜日の営業時間": "17:00-23:00"
+    },
+    "source": "https://www.google.com/maps?cid=8579153730554164862",
+    "method": "Direct public Google Maps verification",
+    "checkedDate": "2026-12-03",
+    "publicName": "Chassy 札幌｜隠れ家ビストロ&バル 札幌駅前"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=8579153730554164862",
+    "https://chassysapporo.owst.jp/",
+    "https://tabelog.com/hokkaido/A0101/A010101/1074518/",
+    "https://www.hotpepper.jp/strJ003517177/",
+    "https://restaurant.ikyu.com/148353",
+    "https://www.instagram.com/chassy.sapporo/"
+  ],
+  "photoSource": {
+    "folder": "1kVbWg2JvmkRgGOFQ635j9UZJ7iEgRyE7",
+    "hero": {
+      "driveId": "1vkEsVa6TeNO1YvbV4R9Rq1jogr_bWuko",
+      "title": "E310A426-ABD4-4082-AB72-AAAA60334E5D.jpeg",
+      "width": 1400,
+      "height": 1051
+    },
+    "detail": {
+      "driveId": "1ifk9GNC-pt6zm_QWpWLt-rv7YPy-YeIf",
+      "title": "DCCD8278-8032-4091-9B46-4133C160329B.jpeg",
+      "width": 1400,
+      "height": 1050
+    }
+  },
+  "omissions": [
+    "旧owst公式はHTTP404なので公開リンクから除外。InstagramはHTTP200だがtitle表示名空欄、アカウントhandleと同住所予約媒体の公式リンクで照合。"
+  ]
+}
